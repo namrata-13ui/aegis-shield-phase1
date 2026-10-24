@@ -1,0 +1,26 @@
+SID,STRIDE category,Threat scenario,Component/flow,Linked asset,Initial risk,Mitigation idea
+T01,Spoofing,Credential stuffing or stolen session impersonates employee,Login/API,Confidential employee records,High,"MFA, rate limits, breached-password checks, session revocation"
+T02,Spoofing,Admin identity is phished,Admin console,Restricted payroll and access settings,Critical,"Phishing-resistant MFA, privileged access workstation, alerts"
+T03,Tampering,Request changes another employee ID in a URL,Web app → API,Confidential employee profile,High,Object-level authorization on every request; negative tests
+T04,Tampering,Payroll amount altered before approval,API → payroll,Restricted salary and bank details,Critical,"Server-side validation, dual approval, signed audit trail"
+T05,Repudiation,Admin denies changing a role,Admin → IAM/API,Restricted access-control records,High,"Immutable, timestamped audit logs with actor and before/after values"
+T06,Information disclosure,Database backup stored unencrypted,Database / backup,Restricted payroll and bank data,Critical,"Strong encryption, key separation, restore testing, access logging"
+T07,Information disclosure,Dashboard exposes records across departments,API → dashboard,Confidential employee data,High,Server-side row-level authorization and role tests
+T08,Denial of service,Login endpoint flooded with requests,Internet → web app,Availability of workforce services,High,"Rate limiting, WAF/CDN controls, alerting and capacity plan"
+T09,Elevation of privilege,Ordinary user assigns self admin role,API → IAM,Restricted admin privileges,Critical,Deny privilege changes by users; approval workflow; test authorization
+T10,Information disclosure,AI prompt includes unnecessary salary or bank fields,Database → AI,Restricted payroll data,Critical,"Data minimization, allow-listed fields, redaction, provider review"
+T11,Tampering,AI output is treated as an authoritative payroll instruction,AI → payroll,Restricted payroll records,Critical,AI cannot execute payroll; human approval and deterministic validation
+T12,Information disclosure,Logs capture tokens or personal data,API → logging,Confidential identifiers and secrets,High,"Structured logging allow-list, secret redaction, retention controls"
+T13,Spoofing,Third-party integration token is reused,Partner → API,Confidential client/invoice data,High,"Scoped short-lived credentials, rotation, mutual authentication"
+T14,Tampering,Invoice or expense record modified after approval,API → database,Confidential financial records,High,"State transitions, approval binding, tamper-evident audit trail"
+T15,Repudiation,Ledger transaction has no traceable initiator,Payroll → ledger,Restricted financial ledger,High,"Record service identity, initiating user, correlation ID, timestamp"
+T16,Information disclosure,Export file shared through public link,Dashboard/export,Confidential employee data,High,"Expiring authenticated links, DLP checks, download audit"
+T17,Elevation of privilege,Service account has broad database permissions,API → database,Restricted tables,Critical,"Per-service least privilege, periodic grants review, secret rotation"
+T18,Denial of service,Expensive dashboard query exhausts database,Dashboard → database,Availability of core services,Medium,"Query limits, pagination, timeouts, workload isolation"
+T19,Tampering,CSRF causes a logged-in user to change settings,Browser → web app,Access settings and employee records,High,"CSRF tokens, SameSite cookies, origin validation"
+T20,Information disclosure,Sensitive data appears in browser cache,Web app → browser,Confidential employee data,Medium,Cache-Control no-store for sensitive responses; secure logout
+T21,Spoofing,Password reset flow accepts an unverified email change,User → identity service,Confidential employee identity,High,"Single-use expiring tokens, verified channel, notify old address"
+T22,Tampering,Dependency compromise changes deployed application,Build pipeline → app,Integrity of all company data,High,"Pinned dependencies, provenance, code review, signed artifacts"
+T23,Repudiation,Security events can be deleted by the same admin,Admin → logs,Audit evidence,High,"Separate log-admin role, append-only storage, alert on gaps"
+T24,Information disclosure,AI retrieval searches documents beyond user's access,User → AI retrieval,Confidential and Restricted documents,Critical,Enforce authorization before retrieval; tenant/role filters; test leakage
+T25,Elevation of privilege,Dashboard role mapping defaults unknown roles to admin,Identity → dashboard,Restricted admin functions,Critical,Deny-by-default role mapping; startup validation; regression tests

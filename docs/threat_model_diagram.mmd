@@ -1,0 +1,22 @@
+flowchart LR
+  U[Employee / Admin User] -->|HTTPS login and requests| W[Web App / Dashboard]
+  W -->|API requests| A[API Gateway / Services]
+  A -->|Read/write| D[(Company Database)]
+  A -->|Approved payroll jobs| P[Payroll Engine]
+  P -->|Journal entries| L[Ledger]
+  A -->|Minimized, approved context| AI[AI Layer]
+  AI -->|Insights only| W
+  D -->|Authorized dashboard queries| W
+  subgraph Internet_Trust_Boundary[Internet trust boundary]
+    U
+  end
+  subgraph Company_Network_Trust_Boundary[Company network trust boundary]
+    W
+    A
+    P
+    L
+    AI
+  end
+  subgraph Data_Trust_Boundary[Restricted data boundary]
+    D
+  end

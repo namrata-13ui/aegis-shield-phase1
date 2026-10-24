@@ -1,0 +1,26 @@
+Threat ID,Policy rule(s) to validate
+T01,Passwords and MFA rules 1-3; Access Control rule 1
+T02,Passwords and MFA rules 1; Access Control rules 3-4
+T03,Access Control rules 1-2; Secure Development rule 2
+T04,Access Control rules 1-4; Logging and Monitoring rules 1-2
+T05,Logging and Monitoring rules 1-4
+T06,Encryption rules 2-4; Backup and Recovery rules 1-3
+T07,Access Control rules 1-2; Data Handling rules 2-4
+T08,Secure Development rule 2; Logging and Monitoring rule 5
+T09,Access Control rules 2-4
+T10,Data Handling rules 2-4; Third Parties and Cloud rules 1-3
+T11,Secure Development rules 1-2; Access Control rule 1
+T12,Logging and Monitoring rules 2-4; Data Handling rule 4
+T13,Third Parties and Cloud rules 1-2; Encryption rule 5
+T14,Secure Development rules 1-2; Logging and Monitoring rules 1-2
+T15,Logging and Monitoring rules 1-4
+T16,Data Handling rules 2-4; Third Parties and Cloud rule 4
+T17,Access Control rules 1-3; Third Parties and Cloud rule 2
+T18,Secure Development rule 2; Logging and Monitoring rule 5
+T19,Secure Development rule 2
+T20,Data Handling rules 2-4; Secure Development rule 2
+T21,Passwords and MFA rules 3-5
+T22,Secure Development rules 1,3,5
+T23,Logging and Monitoring rules 3-5; Access Control rule 3
+T24,Data Handling rules 2-4; Access Control rule 1; Third Parties and Cloud rule 3
+T25,Access Control rules 1-3; Secure Development rules 1-2

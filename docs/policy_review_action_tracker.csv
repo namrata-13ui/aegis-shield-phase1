@@ -1,0 +1,12 @@
+Policy,Recommendation,Owner Decision,Status,Evidence or Notes
+Access Control,Require MFA for all privileged accounts,Pending,Awaiting owner review,
+Access Control,Define access removal deadline after termination or role transfer,Pending,Awaiting owner review,
+Access Control,Record reviewer date decisions and unresolved findings,Pending,Awaiting owner review,
+Access Control,Log denied access attempts and test authorization controls,Pending,Awaiting owner review,
+Access Control,Define exception expiry renewal and removal,Pending,Awaiting owner review,
+Passwords and MFA,Require phishing-resistant MFA for privileged accounts,Pending,Awaiting owner review,
+Passwords and MFA,Define password requirements and avoid unnecessary periodic changes,Pending,Awaiting owner review,
+Passwords and MFA,Document lockout and throttling safeguards,Pending,Awaiting owner review,
+Passwords and MFA,Define suspicious-login alert review and escalation,Pending,Awaiting owner review,
+Passwords and MFA,Verify and log password-reset and MFA-factor recovery,Pending,Awaiting owner review,
+Passwords and MFA,Define exception approval expiry and periodic review,Pending,Awaiting owner review,

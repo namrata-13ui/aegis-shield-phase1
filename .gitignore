@@ -1,0 +1,13 @@
+*.env
+.env*
+!.env.example
+**/*secret*
+**/*credential*
+03_Data/*.xlsx
+evidence/*.xlsx
+evidence/zap-juice-shop-alerts.json
+evidence/zap-juice-shop-report.html
+evidence/project-files/
+docs/account_audit_findings_draft.csv
+__pycache__/
+*.pyc
