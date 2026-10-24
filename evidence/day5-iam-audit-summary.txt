@@ -1,0 +1,18 @@
+Day 5 - IAM Account Audit Evidence
+
+Source: 03_Data/Aegis_Access_Review_Extract.xlsx
+Findings CSV: docs/account_audit_findings_draft.csv
+Report: docs/Day5_IAM_Account_Review_Report.md
+
+Total candidate findings: 302
+Medium: 290
+High: 7
+Critical: 5
+
+Finding types:
+No login for 90+ days: 290
+Account active on/after recorded exit date: 6
+Admin without MFA: 5
+Possible shared/generic account: 1
+
+Status: Initial audit completed. Findings are candidates for review, not confirmed security incidents. Validation vault comparison remains pending.

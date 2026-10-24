@@ -1,0 +1,1 @@
+DVWA HTTP Status: 302 - Redirect to login.php

@@ -1,0 +1,20 @@
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0   9984   0      0   0      0      0      0                              0  0   9984   0      0   0      0      0      0                              0  0   9984   0      0   0      0      0      0                              0
+HTTP/1.1 200 OK
+Access-Control-Allow-Origin: *
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+Feature-Policy: payment 'self'
+X-Recruiting: /#/jobs
+Accept-Ranges: bytes
+Cache-Control: public, max-age=0
+Last-Modified: Thu, 22 Oct 2026 13:56:46 GMT
+ETag: W/"2700-1a163e6667e"
+Content-Type: text/html; charset=UTF-8
+Content-Length: 9984
+Vary: Accept-Encoding
+Date: Sat, 24 Oct 2026 06:17:59 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
