@@ -1,0 +1,6 @@
+Screenshot evidence:
+- evidence/day4-juice-shop-localhost.png
+- evidence/day4-dvwa-localhost.png
+
+Captured on: 2026-10-24
+Note: Screenshots were captured using Chrome headless mode against localhost URLs.
