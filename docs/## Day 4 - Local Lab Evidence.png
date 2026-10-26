@@ -1,0 +1,9 @@
+## Day 4 - Local Lab Evidence
+
+* `evidence/day4-docker-containers.txt` - Both containers running; ports bound to 127.0.0.1.
+* `evidence/day4-juice-shop-localhost.html` - Juice Shop response saved; HTTP 200 verified.
+* `evidence/day4-dvwa-final-page.html` - DVWA response saved; initial request returned HTTP 302 redirect to login.php.
+* `evidence/day4-juice-shop-localhost.html.txt` - Juice Shop HTTP status verification note.
+* `evidence/day4-dvwa-localhost-status.txt` - DVWA HTTP status verification note.
+* `evidence/day4-juice-shop-status.txt` - Juice Shop HTTP 200 response documented.
+* `evidence/day4-dvwa-status.txt` - DVWA HTTP 302 redirect to login.php documented.

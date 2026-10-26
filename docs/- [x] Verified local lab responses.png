@@ -1,0 +1,1 @@
+- [x] Verified local lab responses: Juice Shop HTTP 200; DVWA HTTP 302 redirect to login.php; both containers bound to 127.0.0.1

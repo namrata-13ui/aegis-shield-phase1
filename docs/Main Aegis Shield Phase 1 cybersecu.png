@@ -1,0 +1,18 @@
+Main Aegis Shield Phase 1 cybersecurity project Windows CMD par complete kar rahi hoon. Mera project folder hai:
+
+`C:\Users\abhis\Downloads\Aegis_Shield_Phase1_Project_Pack\aegis-shield`
+
+**Ab tak ka kaam:**
+- Day 1–5 ke project files prepare kiye.
+- IAM audit run kiya; 302 candidate findings generate hue.
+- `docs\Day5_IAM_Account_Review_Report.md` aur validation-vault pending note banaya.
+- Juice Shop `http://127.0.0.1:3000` par HTTP 200 de raha hai.
+- DVWA `http://127.0.0.1:8081` par HTTP 302 redirect to `login.php` de raha hai.
+- Dono Docker containers loopback address par running hain.
+- `evidence\day4-docker-localhost-proof.png` maujood hai.
+- `evidence\day4-juice-shop-status.txt` aur `evidence\day4-dvwa-status.txt` status notes banaye.
+- Actual Juice Shop aur DVWA PNG screenshots abhi verify nahi hue.
+- `docs\evidence_log.md` ko correct karna hai: DVWA initial response 302 hai, 200 nahi; status-note lines Day 4 section mein honi chahiye.
+- `hub\phase1_status.md` mein screenshot task abhi pending hai.
+
+Mujhe simple Hinglish mein, ek-ek CMD command dekar step-by-step guide karo. Har baar batao command CMD mein chalani hai ya text Notepad mein paste karna hai. Ab `docs\evidence_log.md` ko sahi tarah update karne se continue karo.
