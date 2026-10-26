@@ -1,0 +1,24 @@
+# Data Classification Review — Phase 1
+
+## Review Scope
+Reviewed the 20 entries in the `difficult_decisions` worksheet of `03_Data/Aegis_Data_Classification_Worksheet.xlsx`.
+
+## Key Recommendations
+1. Keep salary, revised salary and net-pay fields Restricted, with access limited to authorized HR, Payroll and Finance personnel.
+2. Treat employee identifiers, date of birth, gender, exit reasons, performance ratings, leave reasons and account activity as Confidential personal or employment-related information.
+3. Restrict usernames and login activity to authorized IT/Security personnel and relevant system owners.
+4. Review free-text fields such as expense descriptions, leave reasons and payroll notes for sensitive information before wider sharing.
+5. Apply privacy review, data minimization and pseudonymization before joining exit reasons with payroll history.
+6. Restrict financial-control and client commercial data to authorized Finance, audit and relevant account owners.
+
+## Review Outcome
+This is a preliminary review of worksheet recommendations, not data-owner approval or independent validation of every field. Relevant data owners and HR, Finance and Security stakeholders must confirm the decisions.
+
+## Pending Actions
+- [ ] Data owner confirms the 20 classification decisions.
+- [ ] Record accepted changes, rejected changes and reasons.
+- [ ] Update the workbook only after authorized confirmation.
+- [ ] Record the reviewer, review date and approval evidence.
+
+## Status
+Pending data-owner confirmation.
