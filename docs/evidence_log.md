@@ -1,42 +1,47 @@
-﻿
-|Task|Evidence needed|Current state|
-|-|-|-|
-|Day 1|Worksheet screenshot; summary table/chart|Worksheet prepared; capture screenshot locally|
-|Day 2|Diagram; first 10 threat rows|Diagram and 25-row register prepared|
-|Day 3|Policy list; peer feedback note|10 policy drafts prepared; peer review still required|
-|Day 4|Both targets running; loopback-only proof|Config and guide prepared; run locally and capture actual screenshots|
-|Day 5|Findings table; audit findings CSV; IAM review report; validation-vault missed-items note|Audit run against original workbook; 302 candidate findings generated; report updated; validation vault comparison and missed-items note pending|
+﻿# Aegis Shield — Phase 1 Evidence Log
 
-Do not mark evidence as captured until you have actually generated it. Remove fisctional/example data from screenshots if required by programme rules.
+## Task Status
 
-## Day 4 - Local Lab Evidence
+| Task | Evidence Needed | Current State |
+|---|---|---|
+| Day 1 — Data Classification | Worksheet and summary | Prepared; verify screenshot exists before claiming capture |
+| Day 2 — Threat Modelling | STRIDE diagram and threat register | Diagram and 25-row register prepared |
+| Day 3 — Security Policies | Ten policy drafts and peer feedback | Drafts prepared; peer review and owner approval pending |
+| Day 4 — Local Lab | Docker status and localhost evidence | Lab configuration prepared; retain only verified test results and existing screenshots |
+| Day 5 — IAM Audit | Findings, report and validation comparison | 302 candidate findings prepared; validation-vault comparison pending |
+| Data Classification Review | Review of 20 difficult items | Preliminary review prepared; data-owner decisions pending |
+| Policy Review | Access Control and Passwords/MFA recommendations | 11 recommendations awaiting owner feedback |
+| GitHub | Report and project documentation | Selected files pushed to the repository |
+| Programme Submission | Official receipt or confirmation | Save and verify receipt if available |
 
-* `evidence/day4-docker-containers.txt` - Both containers running; ports bound to 127.0.0.1.
+## Day 4 — Local Lab Evidence
 
-* `evidence/day4-juice-shop-localhost.html` - Juice Shop response saved; HTTP 200 verified.
-* `evidence/day4-dvwa-final-page.html` - DVWA final page saved; HTTP 200 verified.
-* `evidence/day4-juice-shop-localhost.html.txt` - Juice Shop HTTP status verification note.
-* `evidence/day4-dvwa-localhost-status.txt` - DVWA HTTP status verification note.
+Expected evidence files (verify that each file exists before submission):
 
-## Day 5 - IAM Audit Evidence
+- `evidence/day4-docker-containers.txt`
+- `evidence/day4-juice-shop-localhost.html`
+- `evidence/day4-dvwa-final-page.html`
+- `evidence/day4-juice-shop-localhost.png`
+- `evidence/day4-dvwa-localhost.png`
 
-* `evidence/day5-iam-audit-summary.txt` - Automated IAM audit summary; 302 candidate findings recorded; validation vault comparison pending.
-* `docs/validation_vault_missed_items_note.md` - Validation vault unavailable during project-folder search; comparison pending.
-* `docs/Day5_IAM_Account_Review_Report.md` - IAM review report prepared; findings remain candidates pending validation.
+## Day 5 — IAM Audit Evidence
 
-* `evidence/day4-juice-shop-status.txt` - Juice Shop HTTP 200 response documented.
-* `evidence/day4-dvwa-status.txt` - DVWA HTTP 302 redirect to login.php documented.
+- 302 candidate findings were generated from the audit workbook.
+- Findings remain candidates until compared against the official validation vault.
+- Record confirmed findings, false positives and missed items after validation.
+- Do not describe candidate findings as confirmed security incidents.
 
+## Outstanding Actions
 
+1. Obtain data-owner decisions for the 20 classification review items.
+2. Obtain policy-owner feedback and record accepted changes.
+3. Obtain the official validation vault and complete the comparison.
+4. Verify repository collaborator access.
+5. Retain the official programme submission receipt or confirmation.
 
+## Evidence Integrity
 
+Only describe evidence as captured or verified when the corresponding file or test exists. Do not invent reviewer approvals, validation results, screenshots, collaborator access or submission confirmation.
 
-## Screenshot Evidence - 2026-10-24
-
-- `evidence/day4-juice-shop-localhost.png` - Juice Shop screenshot captured using Chrome headless mode.
-- `evidence/day4-dvwa-localhost.png` - DVWA screenshot captured using Chrome headless mode.
-
-## Data Classification Review
-
-- `docs/data_classification_review.md` - Preliminary review of 20 difficult decisions; data-owner confirmation pending.
-- Policy review action tracker created; 11 recommendations awaiting owner review.
+**Prepared by:** Namrata Vishwakarma  
+**Project:** Aegis Shield — Phase 1
