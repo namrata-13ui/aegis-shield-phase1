@@ -1,0 +1,21 @@
+Action,Resource,ADMIN,HR,MANAGER,EMPLOYEE,Justification for Yes / scope
+View own profile,Employee profile,Own,Yes,Own,Own,HR may view employee profiles for authorised HR duties
+Edit own contact details,Employee profile,Own,Yes,Own,Own,HR may update employee contact details as part of HR duties
+View all employee records,Employee records,No,Yes,No,No,HR needs employee records for approved HR operations
+Create employee record,Employee records,No,Yes,No,No,HR creates employee records during onboarding
+Change employee role/department,Employee access,Yes,Yes,No,No,Admin manages system roles; HR updates approved department assignments
+Create user account,User accounts,Yes,No,No,No,Admin provisions accounts from approved requests
+Disable account on exit,User accounts,Yes,Yes,No,No,HR confirms exit; Admin disables access after authorised notification
+View team records,Team records,No,No,Own,No,Manager views only records for their assigned team
+Approve team leave/request,Leave requests,No,No,Yes,No,Manager approves requests for their team; no self-approval
+Submit own leave/request,Leave requests,No,No,No,Own,Employees submit only their own requests
+View payroll details,Payroll,No,Yes,No,No,Authorised HR payroll staff view payroll data for assigned duties
+Create or edit payroll,Payroll,No,Yes,No,No,Authorised HR staff prepare payroll; approval is separate
+Approve payroll run,Payroll,No,No,Yes,No,Independent approver approves payroll prepared by another person
+Export bulk employee data,Employee records,No,Yes,No,No,Authorised HR staff export only for approved business purposes
+View security/audit logs,Audit logs,Yes,Yes,No,No,Admin investigates technical events; authorised HR reviews relevant events
+Change or delete audit logs,Audit logs,No,No,No,No,Logs must be protected from alteration and deletion
+Grant admin privileges,Privileged access,No,No,No,No,Privileged access requires separate approval and provisioning
+Approve own access request,Access requests,No,No,No,No,No user may approve their own access request
+Manage system configuration,System configuration,Yes,No,No,No,Admin maintains approved technical configuration changes
+View company policies,Company policies,Yes,Yes,Yes,Yes,All roles may read relevant company policies
