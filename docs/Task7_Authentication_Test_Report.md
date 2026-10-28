@@ -40,11 +40,13 @@ To test basic authentication functionality in the authorised local lab environme
 
 \## 3. Evidence
 
-\- `evidence/task7\_auth02\_failed\_login.png` — Screenshot of the failed-login test.
+\- `evidence/task7_auth02_failed_login.png` — Screenshot of the failed-login test.
 
 
 
-\## 4. Conclusion
+\- `evidence/task7_auth05_password_reset.png` — Screenshot of the password-reset test.
+
+## 4. Conclusion
 
 Basic authentication tests were performed in the local OWASP Juice Shop lab. Acceptance of a weak password was observed and should be reviewed. Logout session invalidation and session expiry require further verification.
 
