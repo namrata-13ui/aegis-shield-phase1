@@ -40,3 +40,9 @@ Weak-password acceptance was observed. Invalid-login handling and password reset
 **Evidence:** Record the login and logout results in the test evidence. The token value was not exposed or stored in the report.
 
 **Note:** This confirms that the client-side token was removed on logout. Protected-route denial should be recorded separately as access-control evidence.
+
+
+
+Protected-route denial: PASS.
+After logout, accessing /#/administration returned
+403 Forbidden: "You are not allowed to access this page!"
