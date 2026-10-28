@@ -16,7 +16,7 @@ To test basic authentication functionality in the authorised local lab environme
 | AUTH-02 | Invalid Login | Incorrect password displayed Invalid email or password. | Tested |
 | AUTH-03 | Logout and Access Control | After logout, Account menu displayed Login; Administration returned HTTP 403. | Partially tested |
 | AUTH-04 | Password Reset | Password changed successfully and login with new password worked. | Tested |
-| AUTH-05 | Session Expiry | Session expiry was not tested. | Not tested |
+| AUTH-05 | Session Expiry | Source code configures JWT expiry as 6h, but the newly issued token payload showed no exp claim. Actual expiry behavior remains unverified. | Pending |
 
 ## 3. Evidence
 - `evidence/task7_auth02_failed_login.png`
