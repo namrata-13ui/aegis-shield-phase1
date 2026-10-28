@@ -28,3 +28,15 @@ After logout, the Account menu displayed Login. Accessing `http://localhost:3000
 
 ## 5. Conclusion
 Weak-password acceptance was observed. Invalid-login handling and password reset were tested. Administration access was blocked after logout. Session-token invalidation and session expiry require further verification.
+
+**Result:** PASS — local Juice Shop session-token removal verified.
+
+**Test steps:**
+1. Logged in to the local Juice Shop application.
+2. Checked `localStorage.getItem('token') !== null`; result was `true`.
+3. Logged out using the application’s Logout option.
+4. Repeated the same check; result was `false`.
+
+**Evidence:** Record the login and logout results in the test evidence. The token value was not exposed or stored in the report.
+
+**Note:** This confirms that the client-side token was removed on logout. Protected-route denial should be recorded separately as access-control evidence.
