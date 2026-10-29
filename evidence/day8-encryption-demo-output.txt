@@ -1,0 +1,41 @@
+DAY 8: ENCRYPTION AND MASKING DEMO
+Fake employee records: 20
+
+Encrypted data (first employee):
+{'name': 'Employee_01', 'salary_encrypted': 'gAAAAABq4wxuV-lcp-SK60PrbeJC2t_ycA4P5sCntrdo-sf5lW-p61Jj97VSVBtUtE2WOY6QEiO0ZGEv3_TjcQXzPfCe-oQxeA==', 'bank_encrypted': 'gAAAAABq4wxuWnu8gYuPXJrintF0Cx4NvUt02z86O4YDHa_wNYMeqQkoUCFLvXy2lt5BsN-rWOyM7z-dyc3TALPgn1hl-ahM7A=='}
+
+Masked display:
+Employee_01: Salary=Entry band, Bank=xxxx0001
+Employee_02: Salary=Mid band, Bank=xxxx0002
+Employee_03: Salary=Mid band, Bank=xxxx0003
+Employee_04: Salary=Mid band, Bank=xxxx0004
+Employee_05: Salary=Mid band, Bank=xxxx0005
+Employee_06: Salary=Mid band, Bank=xxxx0006
+Employee_07: Salary=Mid band, Bank=xxxx0007
+Employee_08: Salary=Mid band, Bank=xxxx0008
+Employee_09: Salary=Mid band, Bank=xxxx0009
+Employee_10: Salary=Mid band, Bank=xxxx0010
+Employee_11: Salary=Mid band, Bank=xxxx0011
+Employee_12: Salary=Mid band, Bank=xxxx0012
+Employee_13: Salary=Mid band, Bank=xxxx0013
+Employee_14: Salary=Senior band, Bank=xxxx0014
+Employee_15: Salary=Senior band, Bank=xxxx0015
+Employee_16: Salary=Senior band, Bank=xxxx0016
+Employee_17: Salary=Senior band, Bank=xxxx0017
+Employee_18: Salary=Senior band, Bank=xxxx0018
+Employee_19: Salary=Senior band, Bank=xxxx0019
+Employee_20: Salary=Senior band, Bank=xxxx0020
+
+Correct key test:
+Decrypted salary: 27500
+Decrypted bank: 987654320001
+Correct key: SUCCESS
+
+Wrong key test:
+Wrong key: FAILED as expected.
+
+No-key test:
+A valid key is required for decryption.
+
+DEMO COMPLETE
+Demo key is temporary and is not saved to disk.
