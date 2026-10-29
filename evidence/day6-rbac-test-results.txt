@@ -1,0 +1,13 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.8, pytest-9.1.1, pluggy-1.7.0 -- C:\Python314\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\abhis\Downloads\Aegis_Shield_Phase1_Project_Pack\aegis-shield
+collecting ... collected 3 items
+
+scripts/test_rbac_matrix.py::TestRBACMatrix::test_matrix_not_empty PASSED [ 33%]
+scripts/test_rbac_matrix.py::TestRBACMatrix::test_permission_values_valid 
+scripts/test_rbac_matrix.py::TestRBACMatrix::test_permission_values_valid PASSED [ 66%]
+scripts/test_rbac_matrix.py::TestRBACMatrix::test_yes_permissions_have_justifications 
+scripts/test_rbac_matrix.py::TestRBACMatrix::test_yes_permissions_have_justifications PASSED [100%]
+
+==================== 3 passed, 95 subtests passed in 0.07s ====================
