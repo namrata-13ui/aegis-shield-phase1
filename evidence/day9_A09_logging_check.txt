@@ -1,0 +1,9 @@
+A09 - Security Logging and Monitoring Failures
+
+Test: Controlled failed login followed by Docker log review
+Login endpoint: POST /rest/user/login
+Response: HTTP 401
+Docker log check: No output returned for the reviewed time window, including immediately after the failed login attempt.
+
+Result: Inconclusive - Further Validation Required.
+Limitation: Empty Docker log output does not prove logging is disabled. Container logging configuration, application log destination, and monitoring/alerting require further validation.

@@ -1,0 +1,10 @@
+A10 - Mishandling of Exceptional Conditions
+
+Test: Request for a non-existent product ID
+Endpoint: GET /api/Products/999999
+Response: HTTP 404 Not Found
+Response body: {"message":"Not Found","errors":[]}
+
+Result: Basic Check Passed - Further Validation Required.
+Observation: The application returned a generic 404 response without exposing an internal stack trace or database error in the observed response.
+Limitation: This single invalid-ID test does not cover all exceptional conditions or error-handling paths.
