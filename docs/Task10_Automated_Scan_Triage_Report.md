@@ -22,7 +22,7 @@
 
 \- ZAP Version: 2.17.0
 
-\- Total endpoints: 93
+\- ZAP processed 93 endpoints during the baseline scan.
 
 \- High: 0
 
@@ -32,7 +32,8 @@
 
 \- Informational: 4
 
-\- ZAP-reported false positives: 0
+\- ZAP-reported false positives: 0
+This is the scanner-reported false-positive count and does not mean that all alerts were manually validated.
 
 
 
@@ -180,3 +181,7 @@ Review the identified security-header and CORS configurations, investigate JavaS
 
 
 
+
+
+### CORS Clarification
+Wildcard CORS alone does not establish sensitive data exposure; verify the application's actual cross-origin access behaviour.
