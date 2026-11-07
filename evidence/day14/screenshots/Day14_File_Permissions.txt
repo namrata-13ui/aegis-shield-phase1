@@ -1,0 +1,5 @@
+evidence\day14\audit_log.jsonl NT AUTHORITY\SYSTEM:(F)
+                               BUILTIN\Administrators:(F)
+                               MSI\abhis:(F)
+
+Successfully processed 1 files; Failed processing 0 files
