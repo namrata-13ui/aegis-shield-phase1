@@ -1,0 +1,6 @@
+DAY 14 ACCESS CONTROL TEST
+Unauthorized write attempt: BLOCKED
+Result: Access is denied
+Permission restoration: SUCCESSFUL
+Normal write after restoration: SUCCESSFUL
+Final status: PASSED
