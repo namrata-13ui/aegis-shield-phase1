@@ -1,0 +1,50 @@
+{
+    "generated_at": "2026-11-11T11:14:24.934261+00:00",
+    "source_file": "C:\\Users\\abhis\\Downloads\\Aegis_Shield_Phase1_Project_Pack\\aegis-shield\\evidence\\day14\\audit_log.jsonl",
+    "total_events": 8,
+    "total_alerts": 4,
+    "invalid_lines": 0,
+    "alerts": [
+        {
+            "event_id": "1",
+            "timestamp": "2026-11-05T09:00:00Z",
+            "actor": "admin01",
+            "action": "SALARY_UPDATED",
+            "severity": "MEDIUM",
+            "reason": "Sensitive employee salary record was modified.",
+            "source_ip": "192.0.2.10",
+            "status": "REQUIRES_REVIEW"
+        },
+        {
+            "event_id": "5",
+            "timestamp": "2026-11-05T09:20:00Z",
+            "actor": "admin01",
+            "action": "PAYROLL_REPORT_EXPORTED",
+            "severity": "HIGH",
+            "reason": "Sensitive payroll report export requires review.",
+            "source_ip": "192.0.2.10",
+            "status": "REQUIRES_REVIEW"
+        },
+        {
+            "event_id": "6",
+            "timestamp": "2026-11-05T09:25:00Z",
+            "actor": "hr01",
+            "action": "SALARY_UPDATED",
+            "severity": "MEDIUM",
+            "reason": "Sensitive employee salary record was modified.",
+            "source_ip": "192.0.2.20",
+            "status": "REQUIRES_REVIEW"
+        },
+        {
+            "event_id": "7",
+            "timestamp": "2026-11-05T09:30:00Z",
+            "actor": "admin02",
+            "action": "PAYROLL_REJECTED",
+            "severity": "MEDIUM",
+            "reason": "Payroll rejection event requires review.",
+            "source_ip": "192.0.2.40",
+            "status": "REQUIRES_REVIEW"
+        }
+    ],
+    "validation_errors": []
+}

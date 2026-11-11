@@ -1,0 +1,28 @@
+AEGIS SHIELD - DAY 15 SECURITY MONITORING
+================================================
+Total events processed: 8
+Total alerts generated: 4
+Invalid log entries: 0
+
+ACTION COUNTS:
+EMPLOYEE_DETAILS_UPDATED: 1
+PAYROLL_APPROVED: 1
+PAYROLL_REJECTED: 1
+PAYROLL_REPORT_EXPORTED: 1
+SALARY_UPDATED: 2
+SALARY_VIEWED: 2
+
+ACTOR ACTIVITY:
+admin01: 3 events
+admin02: 1 events
+hr01: 2 events
+hr02: 2 events
+
+SECURITY ALERTS:
+[MEDIUM] SALARY_UPDATED | Actor: admin01 | Event ID: 1
+[HIGH] PAYROLL_REPORT_EXPORTED | Actor: admin01 | Event ID: 5
+[MEDIUM] SALARY_UPDATED | Actor: hr01 | Event ID: 6
+[MEDIUM] PAYROLL_REJECTED | Actor: admin02 | Event ID: 7
+
+Note: Alerts indicate events requiring review.
+They do not independently prove malicious activity.
