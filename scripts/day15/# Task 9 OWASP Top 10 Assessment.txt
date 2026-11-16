@@ -1,0 +1,63 @@
+# Task 9: OWASP Top 10 Assessment
+
+**Application:** OWASP Juice Shop  
+**Target:** http://127.0.0.1:3000  
+**Environment:** Local training lab only  
+**Status:** Manual testing in progress. A01 completed; A02–A10 pending.
+
+## 1. Objective
+
+Perform authorized security checks against the local Juice Shop application. Record evidence and classify each category as Found, Not Found, or Not Tested. Scanner alerts are leads that require validation, not automatically confirmed vulnerabilities.
+
+## 2. OWASP Top 10 Test Plan and Results
+
+| Category | Planned local test | Result |
+|---|---|---|
+| A01: Broken Access Control | Check protected pages and unauthorized access. | **Not Found** |
+| A02: Cryptographic Failures | Inspect local HTTP responses and browser storage for sensitive data exposure. | Not Tested |
+| A03: Injection | Use normal application inputs to check for unexpected query or error behavior. | Not Tested |
+| A04: Insecure Design | Review a user-facing workflow for missing authorization or business-rule checks. | Not Tested |
+| A05: Security Misconfiguration | Inspect response headers, including CSP, and review ZAP alerts. | Not Tested |
+| A06: Vulnerable and Outdated Components | Review available dependency/version information and scanner evidence. | Not Tested |
+| A07: Identification and Authentication Failures | Check login failure handling, session behavior, and logout access. | Not Tested |
+| A08: Software and Data Integrity Failures | Review dependency and application integrity information. | Not Tested |
+| A09: Security Logging and Monitoring Failures | Observe whether safe test events produce relevant application or lab logs. | Not Tested |
+| A10: Server-Side Request Forgery (SSRF) | Review URL-fetching features, if present, using safe local checks. | Not Tested |
+
+### A01: Broken Access Control – Test Result
+
+**Result:** Not Found
+
+**Observation:** Accessing the administration page while logged out returned HTTP 403 with the message "You are not allowed to access this page!".
+
+**Evidence:** `evidence/day9_A01_access_control.png`
+
+This test did not demonstrate unauthorized access to the administration page.
+
+## 3. Existing Scanner Evidence
+
+The existing file `evidence/zap-findings-summary.md` reports:
+
+1. Content Security Policy (CSP) Header Not Set — Medium risk; requires validation.
+2. Cross-Domain Misconfiguration — Medium risk; validate whether wildcard CORS exposes sensitive data.
+3. Modern Web Application — Informational; not a confirmed vulnerability.
+
+These scanner alerts are not confirmed manual test findings.
+
+## 4. Result Recording Rules
+
+- **Found:** A reproducible issue is observed and supported by evidence.
+- **Not Found:** The specified test was performed and did not demonstrate the issue.
+- **Not Tested:** The test was not performed, could not be performed, or lacked sufficient evidence.
+
+## 5. Evidence
+
+Save screenshots, sanitized request/response excerpts, and test notes under `evidence/`. Do not include passwords, session tokens, or other secrets.
+
+## 6. Threat Model Mapping
+
+Map each validated finding to the most relevant scenario in `docs/threat_register.csv`. A mapping is a relationship to the design threat, not proof that the threat has been exploited.
+
+## 7. Payroll Application Reflection
+
+Broken Access Control can be especially dangerous in a payroll application because it may allow unauthorized users to view or modify employee salary and bank records. Actual impact depends on the system's controls and the issue demonstrated by testing.

@@ -1,0 +1,33 @@
+# Task 7: Authentication Test Report
+
+## 1. Objective
+The objective of this task is to review authentication controls and document the results of authorized authentication testing in the Aegis Shield project.
+
+## 2. Scope
+Testing focuses on login behavior, authentication validation, session handling, and access control in the authorized local lab environment.
+
+## 3. Test Cases
+
+| Test ID | Test Case | Expected Result | Status |
+|---|---|---|---|
+| AUTH-01 | Open the login page | Login page loads successfully | Observed |
+| AUTH-02 | Submit empty credentials | Application validates or rejects the request | Pending verification |
+| AUTH-03 | Submit invalid credentials | Access is denied | Pending verification |
+| AUTH-04 | Verify successful login with authorized test credentials | Valid credentials allow access | Pending verification |
+| AUTH-05 | Review session behavior after logout | Protected access requires a valid session | Pending verification |
+
+## 4. Findings
+The authentication test cases have been documented. Actual results must be recorded after each test is performed. No vulnerability is confirmed solely from the test plan.
+
+## 5. Recommendations
+- Enforce strong password policies.
+- Apply rate limiting to repeated failed login attempts.
+- Use secure session management and invalidate sessions on logout.
+- Protect authentication endpoints against common attacks.
+- Record authentication events for security monitoring.
+
+## 6. Conclusion
+This report establishes the authentication testing checklist for the Aegis Shield project. Final conclusions will be added after the test cases have been executed and their results verified.
+
+## 7. Evidence
+Store relevant screenshots and test observations in the project's evidence directory. Do not include real passwords, session tokens, or other secrets in the report.
