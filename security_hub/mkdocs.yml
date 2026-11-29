@@ -11,6 +11,7 @@ nav:
   - Audit Logging: sections/audit-logging.md
   - Security Monitoring: sections/security-monitoring.md
   - Hosting Comparison: sections/hosting-comparison.md
+  - Section Overview: sections/index.md
 
 docs_dir: docs
 site_dir: site

@@ -1,8 +1,8 @@
-\# Aegis Shield – Security Hub
+# Aegis Shield – Security Hub
 
 
 
-\## Overview
+## Overview
 
 
 
@@ -10,23 +10,23 @@ Welcome to the Aegis Shield Security Hub, a cybersecurity training project demon
 
 
 
-\## Project Highlights
+## Project Highlights
 
 
 
-\- Security policies and governance documentation
+- Security policies and governance documentation
 
-\- Risk assessment and compliance mapping
+- Risk assessment and compliance mapping
 
-\- Role-Based Access Control (RBAC)
+- Role-Based Access Control (RBAC)
 
-\- Audit logging and integrity verification
+- Audit logging and integrity verification
 
-\- Security monitoring and alert summaries
+- Security monitoring and alert summaries
 
 
 
-\## Monitoring Snapshot
+## Monitoring Snapshot
 
 
 
@@ -50,15 +50,15 @@ Alerts indicate events requiring review. They do not independently prove malicio
 
 
 
-\## Training Data Notice
+## Training Data Notice
 
 
 
-\*\*All data, users, systems, findings, events, and identifiers presented in this Security Hub are fictional training data.\*\* They do not represent real individuals, organizations, production systems, or actual security incidents.
+**All data, users, systems, findings, events, and identifiers presented in this Security Hub are fictional training data.** They do not represent real individuals, organizations, production systems, or actual security incidents.
 
 
 
-\## Security and Privacy
+## Security and Privacy
 
 
 
@@ -66,7 +66,7 @@ This public hub contains curated educational documentation only. Vulnerable lab 
 
 
 
-\## Project Purpose
+## Project Purpose
 
 
 
