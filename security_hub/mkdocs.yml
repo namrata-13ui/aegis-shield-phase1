@@ -1,0 +1,18 @@
+site_name: Aegis Shield Security Hub
+site_description: Cybersecurity training and security governance documentation
+
+theme:
+  name: material
+
+nav:
+  - Home: index.md
+  - Security Policies: sections/security-policies.md
+  - Risk & Compliance: sections/risk-compliance.md
+  - Audit Logging: sections/audit-logging.md
+  - Security Monitoring: sections/security-monitoring.md
+  - Hosting Comparison: sections/hosting-comparison.md
+
+docs_dir: docs
+site_dir: site
+
+strict: true

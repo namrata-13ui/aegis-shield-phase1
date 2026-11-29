@@ -11,3 +11,4 @@ evidence/project-files/
 docs/account_audit_findings_draft.csv
 __pycache__/
 *.pyc
+/security_hub/site/
